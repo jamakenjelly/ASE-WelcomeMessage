@@ -1,0 +1,7 @@
+{
+    "Enabled": true,
+    "Sender": "SERVER",
+    "Message": "<RichColor Color=\"1, 1, 0, 1\">Welcome To O.W.S.C Servers {0}</> <RichColor Color=\"1, 1, 1, 1\">https://discord.gg/TkwW6F27dM</>",
+    "DelaySeconds": 15.0,
+    "Debug": false
+}

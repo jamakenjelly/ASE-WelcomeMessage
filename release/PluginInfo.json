@@ -1,0 +1,7 @@
+{
+  "FullName": "WelcomeMessage",
+  "Description": "Sends a configurable welcome chat message to a player on login, with {0} replaced by their character name.",
+  "Version": 1.0,
+  "MinApiVersion": 3.56,
+  "Dependencies": []
+}
